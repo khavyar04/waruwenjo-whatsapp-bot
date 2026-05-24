@@ -1,0 +1,38 @@
+[
+  {
+    "message": "hi",
+    "reply": "Hi 😊 I’m here to help you with treatments, costs, or doctors in India. What would you like to know?",
+    "responseTime": 1.912,
+    "type": "dynamic"
+  },
+  {
+    "message": "cost",
+    "reply": "Sure 😊 I can help with cost estimates. What treatment are you looking for?",
+    "responseTime": 0.302,
+    "type": "static"
+  },
+  {
+    "message": "cost",
+    "reply": "Sure 😊 I can help with cost estimates. What treatment are you looking for?",
+    "responseTime": 0.26,
+    "type": "static"
+  },
+  {
+    "message": "heart surgery",
+    "reply": "😊 For heart surgery, costs can range from $6,000 to $20,000. Would you like a more detailed quote for a specific procedure?",
+    "responseTime": 2.402,
+    "type": "dynamic"
+  },
+  {
+    "message": "best hospitals",
+    "reply": "😊 I'd be happy to help you find the best hospital for your needs. \nWhich specialty are you looking for (e.g. cardiology, orthopedics, oncology)?",
+    "responseTime": 3.788,
+    "type": "dynamic"
+  },
+  {
+    "message": "urgent help",
+    "reply": "I understand this might be urgent. I'm here to help you right away.\n\n😊 Don't worry, I'm here to help. What's the medical emergency you're facing right now?\n\nWould you like me to connect you with a doctor immediately?",
+    "responseTime": 2.011,
+    "type": "dynamic"
+  }
+]
